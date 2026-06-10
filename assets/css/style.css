@@ -1,0 +1,124 @@
+/* Ron C. Hoffler Portfolio - HTML5, CSS3, Bootstrap */
+
+:root {
+  --primary: #0d6efd;
+  --dark: #111827;
+  --muted: #6b7280;
+  --light: #f8fafc;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f2937;
+  line-height: 1.7;
+}
+
+.section {
+  padding: 90px 0;
+}
+
+.hero {
+  min-height: 100vh;
+  background:
+    linear-gradient(rgba(17, 24, 39, 0.86), rgba(17, 24, 39, 0.86)),
+    radial-gradient(circle at top left, #2563eb, #111827);
+  padding-top: 80px;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.18rem;
+  font-weight: 700;
+  color: #93c5fd;
+}
+
+.navbar .nav-link {
+  font-weight: 600;
+}
+
+.navbar .nav-link:hover {
+  color: #93c5fd;
+}
+
+.card {
+  border-radius: 18px;
+}
+
+.skill-card,
+.project-card {
+  border: 0;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.skill-card:hover,
+.project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 42px rgba(15, 23, 42, 0.14);
+}
+
+.project-card h4 {
+  font-weight: 700;
+}
+
+.tech {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.check-list {
+  padding-left: 0;
+  margin-bottom: 0;
+}
+
+.check-list li {
+  list-style: none;
+  margin-bottom: 0.7rem;
+}
+
+.timeline {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.timeline-item {
+  background: white;
+  border-left: 5px solid var(--primary);
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);
+}
+
+.contact-section {
+  background: linear-gradient(135deg, #111827, #1d4ed8);
+}
+
+.contact-section a {
+  color: #bfdbfe;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.contact-section a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    text-align: center;
+  }
+
+  .display-4 {
+    font-size: 2.4rem;
+  }
+
+  .section {
+    padding: 65px 0;
+  }
+}
